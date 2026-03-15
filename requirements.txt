@@ -1,0 +1,31 @@
+# ─── TTS Models ───────────────────────────────────────────────────────────────
+chatterbox-tts>=0.1.0          # Voice Cloning (MIT)
+kokoro>=0.9.4                  # Standard TTS (Apache 2.0)
+
+# ─── Deep Learning ────────────────────────────────────────────────────────────
+torch>=2.1.0
+torchaudio>=2.1.0
+
+# ─── Audio ────────────────────────────────────────────────────────────────────
+soundfile>=0.12.1
+
+# ─── Web UI ───────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ─── PDF ──────────────────────────────────────────────────────────────────────
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+
+# ─── Language Detection ───────────────────────────────────────────────────────
+langdetect>=1.0.9
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+numpy>=1.24.0
+
+# ─── Benchmark only (not required for the web app or CLI) ─────────────────────
+# Uncomment to run the full model comparison benchmark:
+# TTS>=0.22.0                  # XTTS-v2 (used in benchmark/config_safe_compare.json)
+
+# ─── System (install separately, not via pip) ─────────────────────────────────
+# macOS:  brew install ffmpeg espeak-ng
+# Linux:  sudo apt install ffmpeg espeak-ng

@@ -1,0 +1,50 @@
+{
+  "output_dir": "output/benchmark",
+  "timeout_seconds": 420,
+  "poll_interval_seconds": 1.0,
+  "texts": [
+    {
+      "id": "en_clone_short",
+      "enabled": true,
+      "language": "en",
+      "path": "examples/example_english.txt",
+      "max_chars": 120
+    },
+    {
+      "id": "en_clone_medium",
+      "enabled": true,
+      "language": "en",
+      "path": "examples/example_english.txt",
+      "max_chars": 220
+    }
+  ],
+  "models": [
+    {
+      "id": "chatterbox_en_clone",
+      "enabled": true,
+      "kind": "model_compare",
+      "model": "chatterbox",
+      "languages": ["en"],
+      "style": "lecture",
+      "voice": "samples/arnold.wav"
+    },
+    {
+      "id": "xtts_en_clone",
+      "enabled": true,
+      "kind": "model_compare",
+      "model": "xtts",
+      "languages": ["en"],
+      "style": "lecture",
+      "voice": "samples/arnold.wav"
+    },
+    {
+      "id": "f5_en_clone",
+      "enabled": true,
+      "kind": "model_compare",
+      "model": "f5",
+      "languages": ["en"],
+      "style": "lecture",
+      "voice": "samples/arnold.wav"
+    }
+  ]
+}
